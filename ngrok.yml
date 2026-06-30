@@ -1,0 +1,14 @@
+version: "3"
+agent:
+  authtoken: 3FEMYn2O3IkhZ4oiFUYIMqdCxji_5iErYvgEHq9hBLYY57fJC
+
+tunnels:
+  chatwoot:
+    proto: http
+    addr: 3000
+  evolution:
+    proto: http
+    addr: 8080
+  n8n:
+    proto: http
+    addr: 5678
